@@ -1,0 +1,36 @@
+.ui-button {
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  height: 2rem;
+}
+
+.ui-button--primary {
+  background-color: #2563eb;
+  color: white;
+}
+
+.ui-button--secondary {
+  background-color: #558ad5;
+  color: white;
+}
+
+.ui-button--primary:hover:not(:disabled){
+    background-color: #d81d1d;
+}
+
+.ui-button--secondary:hover:not(:disabled){
+    background-color: #475569;
+}
+
+.ui-button--danger {
+    background-color: rgb(234, 14, 14);
+    color:white
+}
+
+
+.ui-button--danger:hover:not(:disabled){
+    background-color: #740404;
+}
